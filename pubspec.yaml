@@ -1,0 +1,38 @@
+name: jitsu_sdk
+description: "A new Flutter plugin project."
+version: 0.0.1
+homepage:
+
+environment:
+  sdk: ^3.11.0
+  flutter: '>=3.3.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_web_plugins:
+    sdk: flutter
+  web: ^1.0.0
+  plugin_platform_interface: ^2.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.example.jitsu_sdk
+        pluginClass: JitsuSdkPlugin
+      ios:
+        pluginClass: JitsuSdkPlugin
+      linux:
+        pluginClass: JitsuSdkPlugin
+      macos:
+        pluginClass: JitsuSdkPlugin
+      windows:
+        pluginClass: JitsuSdkPluginCApi
+      web:
+        pluginClass: JitsuSdkWeb
+        fileName: jitsu_sdk_web.dart
